@@ -1,0 +1,8 @@
+.venv/
+temp/
+car_detection_dataset/
+labels.csv
+__pycache__/
+.DS_Store
+yolov8n.pt
+yolov8n-pose.pt
